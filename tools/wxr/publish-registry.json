@@ -371,12 +371,12 @@
     "filePath": "content/dogs/food/can-dogs-eat-chicken.md"
   },
   "/dogs/food/can-dogs-eat-chocolate/": {
-    "date": "2026-08-14",
+    "date": "2026-12-04",
     "title": "Can Dogs Eat Chocolate? No, and Darker Means More Dangerous",
     "filePath": "content/dogs/food/can-dogs-eat-chocolate.md"
   },
   "/dogs/food/can-dogs-eat-grapes/": {
-    "date": "2026-08-14",
+    "date": "2026-12-04",
     "title": "Can Dogs Eat Grapes? No, and \"Just One\" Is Still a Vet Call",
     "filePath": "content/dogs/food/can-dogs-eat-grapes.md"
   },
@@ -417,7 +417,7 @@
   },
   "/dogs/health/allergies/": {
     "date": "2026-11-21T11:13:45+00:00",
-    "title": "Dog Allergies: Why Your Dog Itches Instead of Sneezes",
+    "title": "Dog Allergies: Symptoms, Types, and What Actually Helps",
     "filePath": "content/dogs/health/allergies.md"
   },
   "/dogs/health/dental-care/": {
@@ -432,7 +432,7 @@
   },
   "/dogs/health/fleas-ticks-and-worms/": {
     "date": "2026-11-21T11:13:45+00:00",
-    "title": "Fleas, Ticks & Worms: The Prevention Habit That Beats Every Treatment",
+    "title": "Fleas, Ticks, and Worms in Dogs: Signs, Treatment, and Prevention",
     "filePath": "content/dogs/health/fleas-ticks-and-worms.md"
   },
   "/dogs/health/signs-your-dog-needs-a-vet/": {
@@ -442,7 +442,7 @@
   },
   "/dogs/health/skin-and-coat/": {
     "date": "2026-11-21T11:13:45+00:00",
-    "title": "Dog Skin and Coat: What Healthy Looks Like, and What Problems Mean",
+    "title": "Dog Dry Skin and Coat Problems: Causes, Remedies, and Vet Signs",
     "filePath": "content/dogs/health/skin-and-coat.md"
   },
   "/dogs/health/symptoms/": {
@@ -457,7 +457,7 @@
   },
   "/dogs/health/why-is-my-dog-throwing-up/": {
     "date": "2026-11-21T11:13:45+00:00",
-    "title": "Why Is My Dog Throwing Up? Reading the Difference Between \"Fine\" and \"Go Now\"",
+    "title": "Why Is My Dog Throwing Up? Vomit Colors, Causes, and Red Flags",
     "filePath": "content/dogs/health/why-is-my-dog-throwing-up.md"
   },
   "/dogs/products/": {
@@ -527,7 +527,7 @@
   },
   "/dogs/puppy-care/puppy-vaccination-schedule/": {
     "date": "2026-11-21T11:13:45+00:00",
-    "title": "Puppy Vaccination Schedule: Which Shots, When, and Why the Series Works This Way",
+    "title": "Puppy Vaccination Schedule: Shots by Age, Chart, and Costs",
     "filePath": "content/dogs/puppy-care/puppy-vaccination-schedule.md"
   },
   "/dogs/training/": {
