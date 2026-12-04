@@ -1,7 +1,7 @@
 ---
 url: /cats/products/
 page: Cat Products hub
-seo-title: "Cat Product Reviews & Buying Guides | ThePawManual"   # 50 chars
+seo-title: "Best Cat Gear: 5 Buying Guides, From Litter to Carriers"   # 55 chars
 meta-description: "Buying guides for litter, litter boxes, cat trees, toys, and carriers: what matters, what doesn't, and which picks fit which cats."   # 130 chars
 status: draft-v1
 ---

@@ -1,7 +1,7 @@
 ---
 url: /dogs/training/
 page: Dog Training hub
-seo-title: "Dog Training Guides: Puppy to Adult | ThePawManual"   # 50 chars
+seo-title: "Dog Training Guides: Potty, Crate, Leash and Barking Fixes"   # 58 chars
 meta-description: "Step-by-step dog training guides using positive reinforcement: potty training, crate training, leash skills, barking fixes, and separation anxiety."   # 147 chars
 status: draft-v1
 ---

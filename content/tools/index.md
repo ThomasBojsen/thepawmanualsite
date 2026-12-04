@@ -1,7 +1,7 @@
 ---
 url: /tools/
 page: Tools hub
-seo-title: "Free Pet Calculators & Tools | ThePawManual"   # 43 chars
+seo-title: "7 Free Pet Calculators: Age, Food, Cost and Breed Match"   # 55 chars
 meta-description: "Free dog and cat tools, no signup: age, food and pet cost calculators plus breed selectors. Works in pounds or kilograms, dollars or euros."   # 139 chars
 status: draft-v1
 ---

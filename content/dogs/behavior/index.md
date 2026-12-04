@@ -1,7 +1,7 @@
 ---
 url: /dogs/behavior/
 page: Dog Behavior hub
-seo-title: "Dog Behavior: Why Dogs Do What They Do | ThePawManual"   # 53 chars
+seo-title: "Why Does My Dog Do That? Common Dog Behaviors Explained"   # 55 chars
 meta-description: "Why does my dog lick me, eat grass, follow me around, or shake? Evidence-based answers to common dog behaviors, and when they signal a problem."   # 143 chars
 status: draft-v1
 ---

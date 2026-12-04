@@ -1,7 +1,7 @@
 ---
 url: /dogs/health/
 page: Dog Health hub
-seo-title: "Dog Health: Symptoms & Care Guides | ThePawManual"   # 49 chars
+seo-title: "Dog Health Guide: Symptoms, Care and When to Call the Vet"   # 57 chars
 meta-description: "Dog health guides you can act on: symptom explanations, allergy and dental care, and the clear warning signs that mean it's time to call your vet."   # 146 chars
 status: draft-v1
 ---

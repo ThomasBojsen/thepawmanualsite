@@ -1,7 +1,7 @@
 ---
 url: /cats/food/
 page: Cat Food hub
-seo-title: "Cat Food & Nutrition Guides | ThePawManual"   # 42 chars
+seo-title: "Cat Food Guide: Wet vs Dry, How Much and Foods to Avoid"   # 55 chars
 meta-description: "How to feed an obligate carnivore: choosing cat food, wet vs. dry, how much to feed, and the foods cats should never touch."   # 122 chars
 status: draft-v1
 ---

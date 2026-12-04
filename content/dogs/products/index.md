@@ -1,7 +1,7 @@
 ---
 url: /dogs/products/
 page: Dog Products hub
-seo-title: "Dog Product Reviews & Buying Guides | ThePawManual"   # 50 chars
+seo-title: "Best Dog Gear: 5 Buying Guides, From Beds to GPS Trackers"   # 57 chars
 meta-description: "Buying guides for dog beds, crates, harnesses, tough toys, and GPS trackers: what actually matters, what doesn't, and the best picks per dog type."   # 146 chars
 status: draft-v1
 ---

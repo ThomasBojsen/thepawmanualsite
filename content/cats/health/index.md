@@ -1,7 +1,7 @@
 ---
 url: /cats/health/
 page: Cat Health hub
-seo-title: "Cat Health: Symptoms & Care Guides | ThePawManual"   # 49 chars
+seo-title: "Cat Health Guide: Spot Hidden Illness Before It Gets Worse"   # 58 chars
 meta-description: "Cats hide illness. These guides help you catch it early: symptom explanations, dental and hairball help, and the signs that mean vet now."   # 137 chars
 status: draft-v1
 ---

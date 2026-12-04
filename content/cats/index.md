@@ -1,7 +1,7 @@
 ---
 url: /cats/
 page: Cats hub
-seo-title: "Cat Care: Breeds, Food, Health & Behavior | ThePawManual"   # 56 chars
+seo-title: "Cat Care Guide: Breeds, Food, Health and Behavior Basics"   # 56 chars
 meta-description: "Everything cat owners need: honest breed profiles, feeding guides built for obligate carnivores, health warning signs, and behavior decoded."   # 140 chars
 status: draft-v1
 ---

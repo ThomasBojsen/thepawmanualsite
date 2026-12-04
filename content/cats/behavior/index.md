@@ -1,7 +1,7 @@
 ---
 url: /cats/behavior/
 page: Cat Behavior hub
-seo-title: "Cat Behavior: Why Cats Do What They Do | ThePawManual"   # 53 chars
+seo-title: "Why Does My Cat Do That? Common Cat Behaviors Explained"   # 55 chars
 meta-description: "Why does my cat knead, meow, bite, or hide? Evidence-based answers to cat behavior, and when a change signals a health problem."   # 127 chars
 status: draft-v1
 ---

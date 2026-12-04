@@ -1,7 +1,7 @@
 ---
 url: /dogs/
 page: Dogs hub
-seo-title: "Dog Care: Breeds, Food, Health & Training | ThePawManual"   # 56 chars
+seo-title: "Dog Care Guide: Breeds, Food, Health and Training Basics"   # 56 chars
 meta-description: "Everything dog owners need in one place: honest breed profiles, feeding guides, symptom help, and step-by-step training, with veterinary sources."   # 145 chars
 status: draft-v1
 ---

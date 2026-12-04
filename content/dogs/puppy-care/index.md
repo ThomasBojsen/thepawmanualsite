@@ -1,7 +1,7 @@
 ---
 url: /dogs/puppy-care/
 page: Puppy Care hub
-seo-title: "Puppy Care: Checklists & Schedules | ThePawManual"   # 49 chars
+seo-title: "Puppy Care Guide: Checklists, Schedules and First Weeks"   # 55 chars
 meta-description: "Bringing home a puppy? Checklists and week-by-week schedules for feeding, vaccinations, sleep, teething, and surviving the first night."   # 135 chars
 status: draft-v1
 ---

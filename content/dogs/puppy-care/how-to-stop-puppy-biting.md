@@ -1,7 +1,7 @@
 ---
 url: /dogs/puppy-care/how-to-stop-puppy-biting/
 page: How to Stop Puppy Biting (NEW)
-seo-title: "How to Stop Puppy Biting: What Works (and When)"   # 47 chars
+seo-title: "How to Stop a Puppy From Biting You (and When It Ends)"   # 54 chars
 meta-description: "Puppy biting is normal and it ends: the redirect method, bite inhibition, the overtired trap, and the signs it isn't normal."   # 124 chars
 status: draft-v1
 ---

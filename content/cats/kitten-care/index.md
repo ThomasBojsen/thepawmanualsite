@@ -1,7 +1,7 @@
 ---
 url: /cats/kitten-care/
 page: Kitten Care hub
-seo-title: "Kitten Care: Checklists & Schedules | ThePawManual"   # 50 chars
+seo-title: "Kitten Care Guide: First Weeks, Feeding and Litter Training"   # 59 chars
 meta-description: "Bringing home a kitten? Checklists and schedules for feeding, vaccinations, litter training, and the first weeks, done right."   # 125 chars
 status: draft-v1
 ---
